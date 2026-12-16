@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umair-azam.vercel.app/sitemap.xml

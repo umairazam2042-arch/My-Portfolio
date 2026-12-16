@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { MotionConfig } from 'motion/react'
+import { Helmet } from 'react-helmet-async'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -34,6 +35,12 @@ const App = () => {
   return (
     // "user" respects prefers-reduced-motion for transform and layout animations.
     <MotionConfig reducedMotion="user">
+      <Helmet>
+        <title>Umair Azam | MERN Stack Developer, Sahiwal Pakistan</title>
+        <meta name="description" content="Umair Azam is a MERN stack developer and BS Computer Science student from Sahiwal, Pakistan. Explore projects, skills, CV and contact details." />
+        <link rel="canonical" href="https://umair-azam.vercel.app/" />
+        <meta property="og:url" content="https://umair-azam.vercel.app/" />
+      </Helmet>
       <PageLoader />
       <Ambient />
       <a href="#hero-title" className="skip-link">
