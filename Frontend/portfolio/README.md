@@ -49,3 +49,10 @@ Colors, fonts, spacing and radii are defined as CSS variables at the top of `src
 
 - The contact form does not send to a server. It opens the visitor's email app or WhatsApp with the message filled in.
 - Motion respects the visitor's `prefers-reduced-motion` setting. The particles and custom cursor are turned off for those users.
+
+# Hi, I'm Umair Azam 👋
+
+MERN Stack Developer | BS Computer Science | Sahiwal, Pakistan
+
+🌐 Portfolio: https://umair-azam.vercel.app
+📫 Email: umairazam2042@gmail.com
